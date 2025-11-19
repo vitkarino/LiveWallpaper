@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  Walls
-//
-//  Created by Viktor Kysil on 17/11/25.
-//
-
 import SwiftUI
 import UniformTypeIdentifiers
 import AppKit
@@ -27,7 +20,7 @@ struct ContentView: View {
 			if showRestorePreviousButton {
 				Button("Restore previous") {
 					if let prevURL = currentWallpaperURL {
-						let isSuccess = setWallpaper(to: prevURL)
+						let isSuccess = Wallpaper().set(to: prevURL)
 						showRestorePreviousButton = isSuccess == false
 					}
 				}
@@ -54,26 +47,14 @@ struct ContentView: View {
 				panel.allowsMultipleSelection = false
 				panel.allowedContentTypes = [.mpeg4Movie, .wav, .jpeg, .png]
 				if panel.runModal() == .OK {
-					currentWallpaperURL = getWallpaper()
+					currentWallpaperURL = Wallpaper().get()
 					if let url = panel.url {
-						let isSuccess = setWallpaper(to: url)
+						let isSuccess = Wallpaper().set(to: url)
 						if isSuccess {
 							showRestorePreviousButton = true
 						} else {
 							showRestorePreviousButton = false
 						}
-						
-//						do {
-//							showRestorePreviousButton = false
-//							try NSWorkspace.shared.setDesktopImageURL(
-//								url,
-//								for: NSScreen.main!,
-//								options: [:]
-//							)
-//							showRestorePreviousButton = true
-//						} catch {
-//							print("Failed to set desktop image: \(error)")
-//						}
 					}
 				}
 			}

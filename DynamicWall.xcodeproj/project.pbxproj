@@ -24,25 +24,25 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		1BF105742ECB694700C6F2E5 /* Walls.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Walls.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		1BF105812ECB694800C6F2E5 /* WallsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WallsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		1BF1058B2ECB694800C6F2E5 /* WallsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WallsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1BF105742ECB694700C6F2E5 /* DynamicWall.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DynamicWall.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1BF105812ECB694800C6F2E5 /* DynamicWallTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DynamicWallTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1BF1058B2ECB694800C6F2E5 /* DynamicWallUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DynamicWallUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		1BF105762ECB694700C6F2E5 /* Walls */ = {
+		1BF105762ECB694700C6F2E5 /* DynamicWall */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Walls;
+			path = DynamicWall;
 			sourceTree = "<group>";
 		};
-		1BF105842ECB694800C6F2E5 /* WallsTests */ = {
+		1BF105842ECB694800C6F2E5 /* DynamicWallTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = WallsTests;
+			path = DynamicWallTests;
 			sourceTree = "<group>";
 		};
-		1BF1058E2ECB694800C6F2E5 /* WallsUITests */ = {
+		1BF1058E2ECB694800C6F2E5 /* DynamicWallUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = WallsUITests;
+			path = DynamicWallUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,9 +75,9 @@
 		1BF1056B2ECB694700C6F2E5 = {
 			isa = PBXGroup;
 			children = (
-				1BF105762ECB694700C6F2E5 /* Walls */,
-				1BF105842ECB694800C6F2E5 /* WallsTests */,
-				1BF1058E2ECB694800C6F2E5 /* WallsUITests */,
+				1BF105762ECB694700C6F2E5 /* DynamicWall */,
+				1BF105842ECB694800C6F2E5 /* DynamicWallTests */,
+				1BF1058E2ECB694800C6F2E5 /* DynamicWallUITests */,
 				1BF105752ECB694700C6F2E5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,9 +85,9 @@
 		1BF105752ECB694700C6F2E5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				1BF105742ECB694700C6F2E5 /* Walls.app */,
-				1BF105812ECB694800C6F2E5 /* WallsTests.xctest */,
-				1BF1058B2ECB694800C6F2E5 /* WallsUITests.xctest */,
+				1BF105742ECB694700C6F2E5 /* DynamicWall.app */,
+				1BF105812ECB694800C6F2E5 /* DynamicWallTests.xctest */,
+				1BF1058B2ECB694800C6F2E5 /* DynamicWallUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		1BF105732ECB694700C6F2E5 /* Walls */ = {
+		1BF105732ECB694700C6F2E5 /* DynamicWall */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1BF105952ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "Walls" */;
+			buildConfigurationList = 1BF105952ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "DynamicWall" */;
 			buildPhases = (
 				1BF105702ECB694700C6F2E5 /* Sources */,
 				1BF105712ECB694700C6F2E5 /* Frameworks */,
@@ -108,18 +108,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				1BF105762ECB694700C6F2E5 /* Walls */,
+				1BF105762ECB694700C6F2E5 /* DynamicWall */,
 			);
-			name = Walls;
+			name = DynamicWall;
 			packageProductDependencies = (
 			);
 			productName = Walls;
-			productReference = 1BF105742ECB694700C6F2E5 /* Walls.app */;
+			productReference = 1BF105742ECB694700C6F2E5 /* DynamicWall.app */;
 			productType = "com.apple.product-type.application";
 		};
-		1BF105802ECB694800C6F2E5 /* WallsTests */ = {
+		1BF105802ECB694800C6F2E5 /* DynamicWallTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1BF105982ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "WallsTests" */;
+			buildConfigurationList = 1BF105982ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "DynamicWallTests" */;
 			buildPhases = (
 				1BF1057D2ECB694800C6F2E5 /* Sources */,
 				1BF1057E2ECB694800C6F2E5 /* Frameworks */,
@@ -131,18 +131,18 @@
 				1BF105832ECB694800C6F2E5 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				1BF105842ECB694800C6F2E5 /* WallsTests */,
+				1BF105842ECB694800C6F2E5 /* DynamicWallTests */,
 			);
-			name = WallsTests;
+			name = DynamicWallTests;
 			packageProductDependencies = (
 			);
 			productName = WallsTests;
-			productReference = 1BF105812ECB694800C6F2E5 /* WallsTests.xctest */;
+			productReference = 1BF105812ECB694800C6F2E5 /* DynamicWallTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		1BF1058A2ECB694800C6F2E5 /* WallsUITests */ = {
+		1BF1058A2ECB694800C6F2E5 /* DynamicWallUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1BF1059B2ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "WallsUITests" */;
+			buildConfigurationList = 1BF1059B2ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "DynamicWallUITests" */;
 			buildPhases = (
 				1BF105872ECB694800C6F2E5 /* Sources */,
 				1BF105882ECB694800C6F2E5 /* Frameworks */,
@@ -154,13 +154,13 @@
 				1BF1058D2ECB694800C6F2E5 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				1BF1058E2ECB694800C6F2E5 /* WallsUITests */,
+				1BF1058E2ECB694800C6F2E5 /* DynamicWallUITests */,
 			);
-			name = WallsUITests;
+			name = DynamicWallUITests;
 			packageProductDependencies = (
 			);
 			productName = WallsUITests;
-			productReference = 1BF1058B2ECB694800C6F2E5 /* WallsUITests.xctest */;
+			productReference = 1BF1058B2ECB694800C6F2E5 /* DynamicWallUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 1BF1056F2ECB694700C6F2E5 /* Build configuration list for PBXProject "Walls" */;
+			buildConfigurationList = 1BF1056F2ECB694700C6F2E5 /* Build configuration list for PBXProject "DynamicWall" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				1BF105732ECB694700C6F2E5 /* Walls */,
-				1BF105802ECB694800C6F2E5 /* WallsTests */,
-				1BF1058A2ECB694800C6F2E5 /* WallsUITests */,
+				1BF105732ECB694700C6F2E5 /* DynamicWall */,
+				1BF105802ECB694800C6F2E5 /* DynamicWallTests */,
+				1BF1058A2ECB694800C6F2E5 /* DynamicWallUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		1BF105832ECB694800C6F2E5 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 1BF105732ECB694700C6F2E5 /* Walls */;
+			target = 1BF105732ECB694700C6F2E5 /* DynamicWall */;
 			targetProxy = 1BF105822ECB694800C6F2E5 /* PBXContainerItemProxy */;
 		};
 		1BF1058D2ECB694800C6F2E5 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 1BF105732ECB694700C6F2E5 /* Walls */;
+			target = 1BF105732ECB694700C6F2E5 /* DynamicWall */;
 			targetProxy = 1BF1058C2ECB694800C6F2E5 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -400,11 +400,13 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = DynamicWall;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = vitkarino.DynamicWall;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -431,11 +433,13 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = DynamicWall;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = vitkarino.DynamicWall;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -465,7 +469,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Walls.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Walls";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DynamicWall.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DynamicWall";
 			};
 			name = Debug;
 		};
@@ -485,7 +489,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Walls.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Walls";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DynamicWall.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DynamicWall";
 			};
 			name = Release;
 		};
@@ -528,7 +532,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1BF1056F2ECB694700C6F2E5 /* Build configuration list for PBXProject "Walls" */ = {
+		1BF1056F2ECB694700C6F2E5 /* Build configuration list for PBXProject "DynamicWall" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1BF105932ECB694800C6F2E5 /* Debug */,
@@ -537,7 +541,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		1BF105952ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "Walls" */ = {
+		1BF105952ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "DynamicWall" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1BF105962ECB694800C6F2E5 /* Debug */,
@@ -546,7 +550,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		1BF105982ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "WallsTests" */ = {
+		1BF105982ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "DynamicWallTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1BF105992ECB694800C6F2E5 /* Debug */,
@@ -555,7 +559,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		1BF1059B2ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "WallsUITests" */ = {
+		1BF1059B2ECB694800C6F2E5 /* Build configuration list for PBXNativeTarget "DynamicWallUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1BF1059C2ECB694800C6F2E5 /* Debug */,
